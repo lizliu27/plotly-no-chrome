@@ -40,7 +40,7 @@ def _node():
         return os.path.join(ROOT_DIR, "node.exe") if os.name == "nt" else os.path.join(ROOT_DIR, "bin", "node")
     except ImportError:
         pass
-    raise RenderError("Node.js 20+ not found. Install it, or: pip install 'plotly-no-chrome[node]'")
+    raise RenderError("Node.js 20+ not found. Install it, or: pip install nodejs-wheel-binaries")
 
 
 def _plotlyjs():
