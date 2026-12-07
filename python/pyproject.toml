@@ -1,0 +1,20 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "plotly-no-chrome"
+version = "0.1.0"
+description = "Export plotly figures to PNG and SVG without Chrome or any browser"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.8"
+dependencies = []
+
+[project.optional-dependencies]
+# Brings its own Node.js (about 50 MB download) for machines without Node 20+
+node = ["nodejs-wheel-binaries>=20"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/plotly_no_chrome"]
+artifacts = ["src/plotly_no_chrome/_js/**"]

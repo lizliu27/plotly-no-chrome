@@ -1,0 +1,25 @@
+<!--
+  resvg bug (seen in @resvg/resvg-js 2.6.2 and 2.7.0-alpha.2): content inside TWO nested clipped groups
+  disappears when it extends further left (or up) than about the canvas size, even though the visible
+  part is well inside the canvas.
+
+  Expected: a 150x150 blue square at the top left (the clips are 150x150; the path is clipped).
+  Actual:   nothing is drawn.
+
+  - path starting at x=-200: correct; x=-250: partly drawn; x=-300: more missing; x=-400 and beyond: blank
+  - same with only ONE clipped group: correct
+  - path extending far to the RIGHT instead: correct
+  - same file with a larger canvas (width=1000): correct
+
+  Found with plotly.js's contour plots on log axes (contour fills extend far to the left of the plot area).
+  Run: node bench/resvg-nested-clip-repro.js
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200">
+  <clipPath id="outer"><rect width="150" height="150"/></clipPath>
+  <clipPath id="inner"><rect width="150" height="150"/></clipPath>
+  <g clip-path="url(#outer)">
+    <g clip-path="url(#inner)">
+      <path d="M-400,0H150V150H-400Z" fill="blue"/>
+    </g>
+  </g>
+</svg>

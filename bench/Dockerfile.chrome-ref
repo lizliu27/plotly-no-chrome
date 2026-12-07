@@ -1,0 +1,4 @@
+# Reference only: Chromium on Linux, to check our text measurement against a real browser there.
+FROM pnc-bench
+RUN apt-get update && apt-get install -y --no-install-recommends chromium && rm -rf /var/lib/apt/lists/*
+ENV CHROME=/usr/bin/chromium

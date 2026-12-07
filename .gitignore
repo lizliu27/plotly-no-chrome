@@ -1,0 +1,8 @@
+node_modules/
+.cache/
+out/
+python/dist/
+python/src/plotly_no_chrome/_js/
+*.tgz
+python/LICENSE
+python/NOTICE.md

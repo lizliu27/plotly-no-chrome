@@ -1,0 +1,49 @@
+{
+  "name": "plotly-no-chrome",
+  "version": "0.1.0",
+  "description": "Export plotly figures to SVG and PNG without Chrome or any browser",
+  "main": "lib/index.js",
+  "scripts": {
+    "test": "node test/selfcheck.js"
+  },
+  "keywords": [
+    "plotly",
+    "static",
+    "export",
+    "image",
+    "svg",
+    "png",
+    "headless",
+    "no-chrome",
+    "kaleido"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@resvg/resvg-wasm": "^2.6.2",
+    "fontkit": "^3.0.0",
+    "jsdom": "^29.1.1",
+    "plotly.js-dist-min": "^4.3.1",
+    "pngjs": "^7.0.0"
+  },
+  "bin": {
+    "plotly-no-chrome": "bin/cli.js"
+  },
+  "files": [
+    "lib/",
+    "bin/",
+    "fonts/",
+    "topojson/",
+    "NOTICE.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24.0.0"
+  },
+  "devDependencies": {
+    "pixelmatch": "^8.0.0"
+  },
+  "optionalDependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  }
+}

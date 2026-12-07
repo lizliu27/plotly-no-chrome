@@ -1,0 +1,3 @@
+{"data":[{"type":"bar","name":"Q1","x":["Apples","Bananas","Cherries","Dragonfruit"],"y":[20,14,23,8]},
+{"type":"bar","name":"Q2","x":["Apples","Bananas","Cherries","Dragonfruit"],"y":[12,18,29,11]}],
+"layout":{"title":{"text":"Fruit sales by quarter"},"barmode":"group","xaxis":{"title":{"text":"Fruit"}},"yaxis":{"title":{"text":"Units sold (thousands)"}}}}

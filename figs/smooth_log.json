@@ -1,0 +1,1 @@
+{"data":[{"type":"scatter","mode":"lines","line":{"shape":"spline"},"x":[1,10,100,1000],"y":[2,30,15,400],"name":"spline"}],"layout":{"title":{"text":"Spline + log y"},"xaxis":{"title":{"text":"x axis"}},"yaxis":{"type":"log","title":{"text":"log y"}}}}

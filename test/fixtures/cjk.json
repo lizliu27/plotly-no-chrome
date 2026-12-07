@@ -1,0 +1,2 @@
+{"data":[{"type":"scatter","mode":"lines","name":"收入","x":[1,2,3,4],"y":[3,5,4,6]},{"type":"scatter","mode":"lines","name":"成本（运营）","x":[1,2,3,4],"y":[2,3,3,4]}],
+"layout":{"title":{"text":"年度收入与成本"},"xaxis":{"title":{"text":"季度"}},"yaxis":{"title":{"text":"百万元"}}}}

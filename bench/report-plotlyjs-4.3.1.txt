@@ -1,0 +1,101 @@
+threshold 1% {
+  pass: 946,
+  fail: 59,
+  'out: MathJax': 13,
+  error: 1,
+  'out: WebGL/3D/tile map': 283,
+  'skip: no baseline': 8
+}
+trace                            pass           fail          error WebGL/3D/tile         MathJax skip: no basel
+bar                               129             16                                            1               
+barpolar                            7              4                                                            
+box                                40                                            1                              
+candlestick                        10                                                           2               
+carpet                             48              1                                                            
+choropleth                         27              1              1                                             
+choroplethmap                                                                    4                              
+cone                                                                            20                              
+contour                            42              2                                                            
+contourcarpet                      34              1                                                            
+densitymap                                                                       4                             1
+funnel                             28              6                                                            
+funnelarea                         18              1                                                            
+heatmap                            64              2                             3              1               
+histogram                          34              3                                                            
+histogram2d                         9              1                                                            
+histogram2dcontour                  7              2                                                            
+icicle                             14              1                                                            
+image                              15                                                                           
+indicator                           8              2                             1              1               
+isosurface                                                                      19                              
+mesh3d                                                                          23                              
+ohlc                                8                                                                           
+parcats                            13                                                           1               
+parcoords                                                                       18                              
+pie                                40              6                             4              1               
+quiver                              8                                                                           
+sankey                             34              1                                                            
+scatter                           347             26                            13              4               
+scatter3d                                                                       51                              
+scattercarpet                       8                                                                           
+scattergeo                         41              2              1              2                              
+scattergl                                                                       75                              
+scattermap                                                                      20                             7
+scatterpolar                       24                                            3                              
+scatterpolargl                                                                   5                              
+scattersmith                       11                                                                           
+scatterternary                     13                                            4              2               
+splom                                                                           19                              
+streamtube                                                                      13                              
+sunburst                           25              1                                                            
+surface                                                                         40                              
+table                               1                                            1              3               
+treemap                            24              3                             1                              
+violin                             25                                                                           
+volume                                                                           8                              
+waterfall                          35              1                                                            
+
+worst rendered:
+   9.60% font-variant-bar 
+   5.25% layout_image 
+   4.70% pattern_with_colorscale 
+   4.41% font-decorline-scatter 
+   4.13% h-colorbar_airfoil 
+   4.05% worldcup 
+   3.93% legend_small_vertical 
+   3.91% automargin-minreducedheight 
+   3.86% round-worldcup 
+   3.68% treemap_multi-line_headers 
+   3.28% font-textshadow-scatter 
+   3.02% domain_refs 
+   2.98% ticklabelposition-5 
+   2.83% canada_geo_projections 
+   2.73% container-legend 
+   2.63% pattern_bars 
+   2.42% pattern_bars-path 
+   2.37% texttemplate 
+   2.33% pattern_fgcolor_overlay_fillmode 
+   2.32% pie_legend_line_color_array 
+   2.23% heatmap-text-color-on-missing-data 
+   2.22% pie-slice-legendrank 
+   2.19% treemap_with-without_values_template 
+   2.11% axes_custom-ticks_log-date 
+   2.07% legend_small_horizontal 
+   1.99% contour_legend-colorscale 
+   1.91% legendgroup-titles 
+   1.91% 13 
+   1.67% icicle_with-without_values_template 
+   1.62% funnel_axis_textangle_outside 
+   1.59% cliponaxis_false-dates-log 
+   1.58% automargin-large-margins-horizontal 
+   1.58% geo_legendonly 
+   1.54% scatter_fill_pattern 
+   1.53% automargin-large-margins-both-sides 
+   1.52% sankey_energy 
+   1.47% legendgroup-titles-pie 
+   1.45% histogram2d_legend 
+   1.42% pie_inside-text-orientation 
+   1.40% legend_scroll 
+
+errors:
+  geo_custom-geojson - Unexpected error while fetching from https://raw.githubusercontent.com/python-visualization/folium/master/examples/data/us-states.json

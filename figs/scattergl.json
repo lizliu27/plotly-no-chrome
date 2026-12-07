@@ -1,0 +1,1 @@
+{"data":[{"type":"scattergl","mode":"markers","x":[1,2,3],"y":[3,1,2]}],"layout":{"title":{"text":"scattergl"},"xaxis":{"title":{"text":"x axis"}},"yaxis":{"title":{"text":"y axis"}}}}

@@ -1,0 +1,10 @@
+{"data":[
+{"type":"bar","name":"Planned budget for the fiscal year","x":["Research and development","Sales & marketing","General administration","Customer support operations","Infrastructure","Legal"],"y":[420,310,150,90,260,40]},
+{"type":"bar","name":"<b>Actual</b> spend","x":["Research and development","Sales & marketing","General administration","Customer support operations","Infrastructure","Legal"],"y":[455,280,162,120,240,55]},
+{"type":"scatter","mode":"lines+markers","name":"Variance %","yaxis":"y2","x":["Research and development","Sales & marketing","General administration","Customer support operations","Infrastructure","Legal"],"y":[8.3,-9.7,8,33.3,-7.7,37.5]}],
+"layout":{"title":{"text":"<b>Budget vs actual</b><br>FY2025, all departments","x":0.02,"xanchor":"left"},
+"xaxis":{"automargin":true,"title":{"text":"Department"}},
+"yaxis":{"automargin":true,"title":{"text":"Spend (thousand USD)"},"tickprefix":"$","tickformat":",.0f"},
+"yaxis2":{"overlaying":"y","side":"right","title":{"text":"Variance"},"ticksuffix":"%","automargin":true},
+"legend":{"orientation":"h","y":-0.35,"x":0},
+"annotations":[{"x":"Customer support operations","y":120,"text":"Biggest overrun:<br>+33%","showarrow":true,"arrowhead":2,"ax":40,"ay":-60,"bgcolor":"#fff8e0","bordercolor":"#c90","borderwidth":1}]}}
