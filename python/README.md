@@ -10,11 +10,13 @@ png_bytes = pnc.to_image(fig, format="png")
 
 Needs Node.js 20+ on PATH, or add `nodejs-wheel-binaries` (`pip install nodejs-wheel-binaries`) to bring its own.
 
-Not on PyPI yet: `pip install https://github.com/lizliu27/plotly-no-chrome/releases/download/v0.1.0/plotly_no_chrome-0.1.0-py3-none-any.whl`
+```bash
+pip install plotly-no-chrome
+```
 
 Each call starts Node, so an image takes a few seconds.
 2D charts only: WebGL, 3D and tile-map traces raise `UnsupportedFigureError`.
-See the main README for what is and is not supported.
+See the [main README](https://github.com/lizliu27/plotly-no-chrome#readme) for what is and is not supported.
 Tested on Linux and macOS; Windows is untested.
 
 MIT, copyright lizliu27. The wheel bundles the Node package with its dependencies, Open Sans (Apache-2.0) and

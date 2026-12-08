@@ -11,6 +11,10 @@ license = "MIT"
 requires-python = ">=3.8"
 dependencies = []
 
+[project.urls]
+Homepage = "https://github.com/lizliu27/plotly-no-chrome"
+Issues = "https://github.com/lizliu27/plotly-no-chrome/issues"
+
 [project.optional-dependencies]
 # Brings its own Node.js (about 50 MB download) for machines without Node 20+
 node = ["nodejs-wheel-binaries>=20"]
