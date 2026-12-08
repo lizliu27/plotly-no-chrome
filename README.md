@@ -44,10 +44,10 @@ default: plotly.js's own files, bundled, so nothing is downloaded), `--timeout`/
 
 CLI exit codes: 0 ok, 1 render error, 2 bad usage, 3 unsupported figure.
 
-From Python (not on PyPI yet), see [python/](python/):
+From Python, see [python/](python/):
 
 ```bash
-pip install https://github.com/lizliu27/plotly-no-chrome/releases/download/v0.1.0/plotly_no_chrome-0.1.0-py3-none-any.whl
+pip install plotly-no-chrome
 pip install nodejs-wheel-binaries   # only if there is no Node.js 20+ on PATH
 ```
 
