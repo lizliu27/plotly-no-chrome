@@ -20,10 +20,8 @@ are emulated.
 
 ## Use
 
-Not on the npm registry yet; install the release from GitHub (no git needed):
-
 ```bash
-npm install https://github.com/lizliu27/plotly-no-chrome/archive/refs/tags/v0.1.0.tar.gz
+npm install plotly-no-chrome
 echo '{"data": [{"y": [1, 3, 2]}], "layout": {"title": {"text": "Hello"}}}' > figure.json
 npx plotly-no-chrome figure.json -o chart.png --scale 2
 npx plotly-no-chrome figure.json -o chart.svg
